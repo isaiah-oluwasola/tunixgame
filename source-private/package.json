@@ -1,0 +1,1 @@
+{"name":"tta-build","private":true,"type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"javascript-obfuscator":"^4.1.1","terser":"^5.31.0"}}
